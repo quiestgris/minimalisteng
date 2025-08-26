@@ -1,0 +1,14 @@
+fieldset {
+    border: 1px solid black;
+    padding: 20px;
+    margin: 0;
+    line-height: 0;
+}
+
+fieldset legend {
+    text-align: center;
+}
+
+fieldset legend {
+
+}

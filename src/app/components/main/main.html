@@ -1,0 +1,11 @@
+@for (article of articles; track article.imgPath;) {
+    <div class="article-window">
+        <img class="article-img" src="{{article.imgPath}}" alt="{{article.altImgText}}">
+        <h1>{{article.title}}</h1>
+        Posted on <time datetime="">{{article.date | date:'MMMM'}} {{article.date | date: 'dd'}}, {{article.date | date: "yyy"}}</time>
+        <p>{{article.text}}</p>
+        <a class="read-more-btn" href="">
+            <button>Read more</button>
+        </a>
+    </div> 
+  }
